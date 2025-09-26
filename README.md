@@ -27,9 +27,9 @@ I'm currently learning more about UI animations, usability testing, and modern t
 A simple and elegant dictionary app that allows users to search for words and view definitions. I focused on clear visual hierarchy, responsive layout, and intuitive UX.
 
 - **Skills Applied:** UI/UX design, front-end development, responsive layout
-- **Tech Used:** Figma, HTML, CSS, JavaScript (basic)
+- **Tech Used:** React (basic)
 - **Status:** In progress / Completed
-- 🔗 [View Project](#) *(Replace with actual link when available)*
+- 🔗 [https://github.com/Soyakshya/Portfolio.git](#) 
 
 ---
 
