@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <h1>Simple Quiz</h1>
+      <div class="header-right">
+        <div id="timer" class="timer hidden" aria-live="polite">15s</div>
+        <button id="pause-btn" class="btn btn--ghost small" aria-pressed="false" title="Pause/Resume timer">⏸️</button>
+        <button id="mute-btn" class="btn btn--ghost small" aria-pressed="false" title="Toggle sound">🔊</button>
+        <div id="progress" class="progress">Question 1 of 1</div>
+      </div>
+    </header>
+
+    <!-- Start Screen -->
+    <section class="card" id="start-screen">
+      <h2 class="section-title">Get Started</h2>
+      <form id="start-form" class="start-form">
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option value="web">Web Basics</option>
+            <option value="js">JavaScript</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="difficulty">Difficulty</label>
+          <select id="difficulty" name="difficulty">
+            <option value="easy">Easy </option>
+            <option value="medium" selected>Medium </option>
+            <option value="hard">Hard </option>
+          </select>
+        </div>
+        <div class="field inline">
+          <label for="num-questions">Number of Questions</label>
+          <input id="num-questions" type="number" min="1" max="20" value="5" />
+        </div>
+        <div class="highscore" id="highscore-box">Best: <span id="highscore">0</span></div>
+        <button id="start-btn" class="btn btn--primary" type="submit">Start Quiz</button>
+      </form>
+    </section>
+
+    <!-- Quiz Screen -->
+    <main class="card hidden" id="quiz-card">
+      <div id="question" class="question">Question text</div>
+      <div class="timebar" aria-hidden="true"><div id="timebar-fill" class="timebar__fill"></div></div>
+      <div id="answers" class="answers"></div>
+      <div id="explanation" class="explanation hidden"></div>
+      <div class="controls">
+        <button id="next-btn" class="btn btn--primary" disabled>Next</button>
+        <button id="restart-btn" class="btn btn--ghost hidden">Restart</button>
+      </div>
+    </main>
+
+    <!-- Review Screen -->
+    <section class="card hidden" id="review-card">
+      <h2 class="section-title">Review</h2>
+      <div id="review-list" class="review-list"></div>
+      <div class="controls">
+        <button id="play-again-btn" class="btn btn--primary">Play Again</button>
+      </div>
+    </section>
+
+    <footer class="app__footer">
+      
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
